@@ -66,12 +66,6 @@ Comecei a formação de **Técnico/a Especialista em Tecnologias e Programação
 - **Java:** trabalhei com classes, atributos e construtores em exercícios de programação orientada a objetos.
 - **SQL e UML:** pratiquei consultas com `JOIN` em bases de dados de escola e biblioteca, e modelei o fluxo de empréstimos de uma biblioteca.
 
-### 🌱 Em construção
-
-- Consolidar as bases de programação e desenvolvimento web.
-- Evoluir na organização do código e na utilização de Git.
-- Documentar os projetos para mostrar o processo e o resultado.
-
 <div align="center">
 
 ---
