@@ -5,7 +5,7 @@
 ### Olá, sou a Jay 👋
 **Da interface à base de dados, a aprender construindo.**
 
-[Projeto em destaque](#-da-ideia-ao-projeto) · [Tecnologias](#-a-minha-caixa-de-ferramentas) · [Percurso](#-em-construção)
+[Projeto em destaque](#-da-ideia-ao-projeto) · [Tecnologias](#-a-minha-caixa-de-ferramentas) · [Formação atual](#-o-que-tenho-feito-no-curso)
 
 </div>
 
@@ -53,7 +53,17 @@ Projeto individual de conclusão do curso de **Linguagens de Programação — P
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**A aprofundar:** JavaScript, Git e WordPress.
+**A aprofundar:** programação orientada a objetos, SQL e Git.
+
+### 📚 O que tenho feito no curso
+
+Comecei a formação de **Técnico/a Especialista em Tecnologias e Programação de Sistemas de Informação (nível 5)** em **22 de junho de 2026**.
+
+- **C:** desenvolvi um Escape Room de terminal com pistas, tentativas e um placar guardado em ficheiro.
+- **C#:** pratiquei coleções como filas, pilhas e listas ordenadas em aplicações de consola, incluindo uma lista de tarefas.
+- **Java:** trabalhei com classes, atributos e construtores em exercícios de programação orientada a objetos.
+- **SQL e UML:** pratiquei consultas com `JOIN` em bases de dados de escola e biblioteca, e modelei o fluxo de empréstimos de uma biblioteca.
+- **Sistemas e redes:** configurei Active Directory e DNS no Windows Server em VMware e pratiquei políticas de grupo e cópias de segurança.
 
 ### 🌱 Em construção
 
