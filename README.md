@@ -44,6 +44,8 @@ Projeto individual de desenvolvimento web para gestão de uma escola de surf.
 
 ### 🧰 A minha caixa de ferramentas
 
+**Linguagens que mais me interessam:** C, C#, Java e Python.
+
 **Tecnologias aplicadas no SurfCrew School**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
