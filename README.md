@@ -35,7 +35,7 @@ Projeto individual de conclusão do curso de **Linguagens de Programação — P
 - ⚙️ Painel administrativo com gestão de aulas e utilizadores
 - 🗃️ Base de dados MySQL e acesso através de PDO
 
-**HTML · CSS · PHP · MySQL**
+**HTML · CSS · Bootstrap 5 · PHP · MySQL**
 
 [Explorar o código e a documentação →](https://github.com/jay-braga/surfcrew-school)
 
@@ -52,6 +52,7 @@ Projeto individual de conclusão do curso de **Linguagens de Programação — P
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
