@@ -13,6 +13,8 @@
 
 ### ✦ Um pouco sobre mim
 
+**Procuro um estágio curricular de 500 horas em TI, de 15 de março a 15 de julho de 2027.**
+
 Sou a **Jayelli Braga**, estudante de **Tecnologias e Programação de Sistemas de Informação**. Concluí a formação em **Linguagens de Programação — Programação Web** e tenho vindo a aplicar o que aprendo em aplicações web com **HTML, CSS, PHP e MySQL**.
 
 Tenho mais interesse na lógica de programação, no back-end e nas bases de dados. As linguagens que mais gosto de explorar são **C, C#, Java e Python**.
@@ -63,7 +65,6 @@ Comecei a formação de **Técnico/a Especialista em Tecnologias e Programação
 - **C#:** pratiquei coleções como filas, pilhas e listas ordenadas em aplicações de consola, incluindo uma lista de tarefas.
 - **Java:** trabalhei com classes, atributos e construtores em exercícios de programação orientada a objetos.
 - **SQL e UML:** pratiquei consultas com `JOIN` em bases de dados de escola e biblioteca, e modelei o fluxo de empréstimos de uma biblioteca.
-- **Sistemas e redes:** configurei Active Directory e DNS no Windows Server em VMware e pratiquei políticas de grupo e cópias de segurança.
 
 ### 🌱 Em construção
 
