@@ -15,7 +15,7 @@
 
 Sou a **Jayelli Braga**, estudante de **Tecnologias e Programação de Sistemas de Informação**. Concluí a formação em **Linguagens de Programação — Programação Web** e tenho vindo a aplicar o que aprendo em aplicações web com **HTML, CSS, PHP e MySQL**.
 
-Gosto de ligar a parte visual à lógica por trás de uma aplicação: páginas, autenticação, dados e áreas de gestão.
+Tenho mais interesse na lógica de programação, no back-end e nas bases de dados. As linguagens que mais gosto de explorar são **C, C#, Java e Python**.
 
 ### 🌊 Da ideia ao projeto
 
@@ -25,7 +25,7 @@ Gosto de ligar a parte visual à lógica por trás de uma aplicação: páginas,
 #### SurfCrew School
 **Uma escola de surf, uma aplicação de ponta a ponta.**
 
-Projeto individual de desenvolvimento web para gestão de uma escola de surf.
+Projeto individual de conclusão do curso de **Linguagens de Programação — Programação Web**, desenvolvido para gerir uma escola de surf.
 
 - 🔐 Registo, login e recuperação de palavra-passe
 - 🏄 Consulta de horários e inscrição em aulas
