@@ -37,7 +37,7 @@ Projeto individual de desenvolvimento web para gestão de uma escola de surf.
 
 [Explorar o código e a documentação →](https://github.com/jay-braga/surfcrew-school)
 
-<a href="https://github.com/jay-braga/surfcrew-school"><img src="https://github.com/user-attachments/assets/343e3954-7c4d-4489-9939-26939ab17da0" width="100%" alt="Horários de verão e inverno do SurfCrew School" /></a>
+<a href="https://github.com/jay-braga/surfcrew-school"><img src="https://github.com/user-attachments/assets/715025d1-65a4-4f7f-9240-b83a1e5c02ba" width="100%" alt="Página inicial do SurfCrew School" /></a>
 
 </td></tr>
 </table>
